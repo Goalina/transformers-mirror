@@ -1,0 +1,13 @@
+name: test-a2-1
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-runner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello
+        run: echo "Hello from runner"
+      - name: Arch
+        run: uname -m
